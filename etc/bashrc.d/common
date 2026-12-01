@@ -21,6 +21,15 @@ alias git=/F/ulb/git-wrapper
 alias time=/usr/bin/time
 alias d="ls /dev/disk/by-label"
 
+function findlib()
+	{
+		local a="$1"
+		if [[ ! "$1" =~ ^lib.+ ]]; then
+			a="lib$a"
+		fi
+		apt search -n "^$a[-.0-9]*(t64|c2|v5)?$"
+	}
+
 function psc()
 	{
 		ps -e -O pgid,%cpu --sort %cpu
