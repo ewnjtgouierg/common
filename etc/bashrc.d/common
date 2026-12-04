@@ -43,11 +43,6 @@ function stash() {
     fi
 }
 
-if [ "$HOSTNAME" == "elan" ] ; then
-	eval `ssh-agent -s`
-	ssh-add
-fi
-
 gh () {
 	p git/hub/$1 $2 $3
 	}
