@@ -20,6 +20,7 @@ alias comemeet="commit --common"
 alias git=/F/ulb/git-wrapper
 alias time=/usr/bin/time
 alias d="ls /dev/disk/by-label"
+alias grep="grep -E"
 
 function findlib()
 	{
